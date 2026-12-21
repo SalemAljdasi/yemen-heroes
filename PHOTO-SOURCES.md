@@ -9,7 +9,6 @@
 - أحمد محمد نعمان: File:أحمد محمد نعمان.jpg — CC BY-SA 4.0 — Alfas11
 - عبدالله البردوني: ملف البردوني.jpg — ويكيبيديا العربية — https://ar.wikipedia.org/wiki/عبد_الله_البردوني
 - عبدالكريم الإرياني: File:Abdulkareem Al-Eryani.jpeg — ملكية عامة — DoD / Helene C. Stikkel
-- توكل كرمان: File:Tawakkol Karman Photo.jpg — CC BY-SA 4.0 — Salam4yemen
 - حميد القشيبي: File:Hameed Al-Qushaibi.jpg — ملكية عامة PD-Yemen — مؤلف غير معروف
 - باب شبام المنقوش (غلاف الكتيب): File:Shibam, Yemen 16.jpg — CC BY 4.0 — Hasso Hohmann
 
@@ -24,3 +23,5 @@
 - أبطال اليوم (الأطباء والمعلمون والمسعفون): رسم رمزي محترم مكتوب أنه رسم، لأنه يمثل أبطالاً كثيرين لا شخصاً واحداً.
 
 حقوق الصور المأخوذة من الويب والتواصل غير موثقة الترخيص؛ ذُكر مصدر كل صورة تحتها وفي هذا الملف، وتُستبدل فوراً عند طلب صاحب الحق أو توفر إذن أوضح.
+- قحطان محمد الشعبي: File:Qahtan Shaabi.jpg — ويكيميديا كومنز
+- سالم ربيع علي: File:Official portrait of Salim Rubaya Ali.png — ويكيميديا كومنز، ملكية عامة
