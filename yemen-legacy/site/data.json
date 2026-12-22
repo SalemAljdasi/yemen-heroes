@@ -1,0 +1,942 @@
+{
+ "project": "YEMEN LEGACY",
+ "version": "1.0.0-foundation",
+ "halls": [
+  {
+   "id": "grand-hall",
+   "name": "القاعة الكبرى",
+   "desc": "المدخل الرئيسي للمتحف ورحلة الزائر الأولى.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "memory-of-yemen",
+   "name": "ذاكرة اليمن",
+   "desc": "الرحلة التاريخية الشاملة من الجذور إلى الحاضر.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "ancient-yemen",
+   "name": "اليمن القديم والحضارات والممالك",
+   "desc": "سبأ ومعين وحمير وحضرموت وسدودها ومدنها.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "islamic-history",
+   "name": "التاريخ الإسلامي والتحولات",
+   "desc": "دخول الإسلام والدول والتحولات عبر القرون.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "modern-yemen",
+   "name": "التاريخ اليمني الحديث",
+   "desc": "من القرن التاسع عشر إلى قيام الجمهوريتين.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "september-26",
+   "name": "ثورة 26 سبتمبر",
+   "desc": "الضباط الأحرار وقيام الجمهورية العربية اليمنية 1962.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "october-14",
+   "name": "ثورة 14 أكتوبر",
+   "desc": "ردفان والكفاح ضد الوجود البريطاني حتى استقلال 1967.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "liberation",
+   "name": "حركات التحرر والمقاومة الوطنية",
+   "desc": "حركات التحرر في الشمال والجنوب وشخصياتها.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "state-building",
+   "name": "بناء الدولة والتحولات السياسية",
+   "desc": "الوحدة والتحولات السياسية والمؤسسات.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "national-figures",
+   "name": "الشخصيات الوطنية والتاريخية",
+   "desc": "ملفات موثقة لصناع الأحداث عبر الحقب.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "leaders",
+   "name": "الرؤساء والقادة والمسؤولون",
+   "desc": "رؤساء وقادة ومسؤولون وشخصيات عامة.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "fighters",
+   "name": "المناضلون والثوار والمقاومون",
+   "desc": "مناضلون وثوار ومقاومون في الذاكرة الوطنية.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "thinkers",
+   "name": "العلماء والأدباء والمفكرون والصحفيون",
+   "desc": "علم وأدب وفكر وصحافة يمنية.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "military-figures",
+   "name": "الشخصيات العسكرية والأمنية",
+   "desc": "قادة عسكريون وأمنيون بملفات موثقة.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "wars",
+   "name": "الحروب والصراعات والمحطات العسكرية",
+   "desc": "شرح تاريخي متحفي بلا دليل تكتيكي.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "cities",
+   "name": "المدن والمحافظات والمناطق",
+   "desc": "مدن اليمن ومحافظاته ومناطقه عبر الزمن.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "battles-sites",
+   "name": "المعارك والمواقع التاريخية",
+   "desc": "مواقع ومعارك بخطوط زمنية ومراجع.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "documents",
+   "name": "الوثائق والمخطوطات والرسائل",
+   "desc": "مخطوطات ورسائل ووثائق بمصدر وحقوق.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "photo-archive",
+   "name": "الصور والأرشيف الصحفي",
+   "desc": "صور مصنفة بمصدر وحقوق وهوية متحقق منها.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "military-artifacts",
+   "name": "المقتنيات العسكرية التاريخية",
+   "desc": "أسلحة ومعدات بوصفها مقتنيات متحفية موثقة.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "maps",
+   "name": "الخرائط التاريخية والجغرافية",
+   "desc": "طبقات تاريخية وجغرافية للذاكرة.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "audio-visual",
+   "name": "الأغاني والأناشيد والشهادات",
+   "desc": "شهادات صوتية ومرئية موثقة الحقوق.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "human-stories",
+   "name": "القصص والشهادات الإنسانية",
+   "desc": "ذاكرة إنسانية وروايات موثقة.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "timeline-hall",
+   "name": "الخط الزمني التفاعلي",
+   "desc": "محطات اليمن مرتبة زمنياً ومترابطة.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "relations-hall",
+   "name": "شبكة العلاقات التاريخية",
+   "desc": "روابط الأشخاص والأحداث والأماكن.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "sources-hall",
+   "name": "المصادر والمراجع",
+   "desc": "مكتبة مصادر المتحف ومراجعه.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "verification",
+   "name": "قاعة التوثيق والتحقق",
+   "desc": "منهجية التحقق ودرجاته والاختلافات.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  },
+  {
+   "id": "admin-hall",
+   "name": "لوحة الإدارة والأرشفة والمراجعة",
+   "desc": "إدارة المحتوى ومراجعته قبل النشر.",
+   "coverage": "مؤسسة — محتوى تأسيسي وبحث مستمر"
+  }
+ ],
+ "persons": [
+  {
+   "id": "ali-abdul-mughni",
+   "name": "علي محمد حسين عبدالمغني",
+   "era": "26 سبتمبر 1962",
+   "summary": "ضابط ومنظّم ارتبط اسمه بتنظيم الضباط الأحرار وبأحداث قيام الجمهورية العربية اليمنية في 26 سبتمبر 1962، ثم قُتل في أكتوبر 1962 أثناء حملة عسكرية في حريب بمأرب.",
+   "confidence": "موثق جزئياً",
+   "sources": [
+    "yemeni-american",
+    "cambridge-chronology"
+   ],
+   "halls": [
+    "september-26",
+    "national-figures",
+    "fighters"
+   ],
+   "events": [
+    "revolution-26-september-1962"
+   ],
+   "places": [
+    "marib"
+   ],
+   "persons": [],
+   "documents": [],
+   "disputed": [
+    "سنة الميلاد: 1935 مقابل 1937"
+   ],
+   "facts": {
+    "الدور": "ضابط ومنظّم في تنظيم الضباط الأحرار",
+    "السياق الجغرافي": "إب / صنعاء / مأرب"
+   },
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "rajih-labouza",
+   "name": "راجح بن غالب لبوزة",
+   "era": "14 أكتوبر 1963",
+   "summary": "تضعه المصادر المتاحة في قلب مواجهة 14 أكتوبر 1963 في ردفان، بداية الكفاح المسلح ضد الوجود البريطاني في الجنوب. تفاصيل المعركة الدقيقة تعتمد غالباً على روايات محلية لاحقة.",
+   "confidence": "موثق جزئياً / متعدد الروايات",
+   "sources": [
+    "initiative967-labouza",
+    "cambridge-chronology"
+   ],
+   "halls": [
+    "october-14",
+    "fighters"
+   ],
+   "events": [
+    "revolution-14-october-1963"
+   ],
+   "places": [
+    "radfan"
+   ],
+   "persons": [],
+   "documents": [],
+   "disputed": [
+    "توقيت سقوطه خلال يوم 14 أكتوبر",
+    "تفاصيل تقسيم المقاتلين والرسالة"
+   ],
+   "facts": {
+    "السياق": "ردفان / لحج"
+   },
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "abdulrab-al-shaddadi",
+   "name": "عبدالرب قاسم أحمد الشدادي",
+   "era": "2015–2016",
+   "summary": "تذكر المصادر تعيينه قائداً للمنطقة العسكرية الثالثة في أبريل 2015 وقيادته عمليات مأرب، ومقتله في 7 أكتوبر 2016 في صرواح.",
+   "confidence": "موثق جزئياً",
+   "sources": [
+    "barran-shaddadi",
+    "marib360-shaddadi"
+   ],
+   "halls": [
+    "military-figures",
+    "wars"
+   ],
+   "events": [
+    "sirwah-2016"
+   ],
+   "places": [
+    "marib",
+    "sirwah"
+   ],
+   "persons": [],
+   "documents": [],
+   "disputed": [
+    "الرتبة النهائية وصيغتها تختلف بين المصادر"
+   ],
+   "facts": {
+    "المنصب": "قائد المنطقة العسكرية الثالثة",
+    "السياق": "العبدية / مأرب / صرواح"
+   },
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "qahtan-al-shaabi",
+   "name": "قحطان محمد الشعبي",
+   "era": "1920–1981",
+   "summary": "قائد الجبهة القومية للتحرير وأول رئيس لليمن الجنوبي عند الاستقلال في 30 نوفمبر 1967. أُطيح به في حركة 22 يونيو 1969 وخلفه سالم ربيع علي.",
+   "confidence": "موثق جزئياً",
+   "sources": [
+    "wiki-qahtan",
+    "rulers-qahtan"
+   ],
+   "halls": [
+    "october-14",
+    "leaders"
+   ],
+   "events": [
+    "revolution-14-october-1963"
+   ],
+   "places": [
+    "aden"
+   ],
+   "persons": [],
+   "documents": [],
+   "disputed": [
+    "سنة الميلاد 1920 أو 1923",
+    "تأسيس/قيادة الجبهة القومية 1963 أو 1965"
+   ],
+   "facts": {
+    "المنصب": "رئيس جمهورية اليمن الجنوبية الشعبية 1967–1969"
+   },
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "faysal-al-shaabi",
+   "name": "فيصل عبد اللطيف الشعبي",
+   "era": "1935/1936–1970",
+   "summary": "قيادي في الجبهة القومية ووزير اقتصاد بعد استقلال 1967، ثم أول رئيس وزراء لليمن الجنوبي من 6 أبريل إلى 22 يونيو 1969. قُتل في عدن عام 1970 بعد احتجازه.",
+   "confidence": "موثق جزئياً",
+   "sources": [
+    "wiki-faysal",
+    "independent-shaabi"
+   ],
+   "halls": [
+    "october-14",
+    "leaders"
+   ],
+   "events": [
+    "revolution-14-october-1963"
+   ],
+   "places": [
+    "aden"
+   ],
+   "persons": [],
+   "documents": [],
+   "disputed": [
+    "سنة الميلاد 1935 أو 1936",
+    "يوم الوفاة 1 أو 2 أبريل 1970"
+   ],
+   "facts": {
+    "المنصب": "أول رئيس وزراء لليمن الجنوبي 1969"
+   },
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "ibrahim-al-hamdi",
+   "name": "إبراهيم الحمدي",
+   "era": "1943–1977",
+   "summary": "ضابط تولى رئاسة الجمهورية العربية اليمنية بعد حركة 13 يونيو 1974، ودفع إصلاحات إدارية وتنموية. اغتيل في صنعاء في 11 أكتوبر 1977.",
+   "confidence": "موثق جزئياً",
+   "sources": [
+    "wiki-hamdi"
+   ],
+   "halls": [
+    "leaders",
+    "state-building"
+   ],
+   "events": [],
+   "places": [
+    "sanaa-old-city"
+   ],
+   "persons": [],
+   "documents": [],
+   "disputed": [
+    "الجهة المسؤولة عن الاغتيال غير محسومة"
+   ],
+   "facts": {
+    "المنصب": "رئيس الجمهورية العربية اليمنية 1974–1977"
+   },
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "hamid-al-qushaibi",
+   "name": "حميد بن حميد منصور القشيبي",
+   "era": "توفي 2014",
+   "summary": "قائد اللواء 310 مدرع بعمران، ومن القادة المؤيدين لثورة الشباب عام 2011. قُتل في يوليو 2014 أثناء سيطرة الحوثيين على عمران.",
+   "confidence": "موثق جزئياً",
+   "sources": [
+    "ajnet-qushaibi",
+    "initiative967-qushaibi"
+   ],
+   "halls": [
+    "military-figures",
+    "wars"
+   ],
+   "events": [],
+   "places": [],
+   "persons": [],
+   "documents": [],
+   "disputed": [
+    "سنة الميلاد 1940 أو 1956",
+    "تاريخ المقتل 8 أو 9 يوليو 2014"
+   ],
+   "facts": {
+    "المنصب": "قائد اللواء 310 مدرع"
+   },
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "abdullah-al-sallal",
+   "name": "عبد الله يحيى السلال",
+   "era": "1917–1994",
+   "summary": "ضابط قاد حركة 26 سبتمبر 1962 التي أعلنت الجمهورية العربية اليمنية، وتولى رئاستها حتى أُطيح به في 5 نوفمبر 1967.",
+   "confidence": "موثق",
+   "sources": [
+    "wiki-sallal"
+   ],
+   "halls": [
+    "september-26",
+    "leaders"
+   ],
+   "events": [
+    "revolution-26-september-1962"
+   ],
+   "places": [
+    "sanaa-old-city"
+   ],
+   "persons": [],
+   "documents": [],
+   "disputed": [
+    "بداية الرئاسة تؤرخ 26 أو 27 أو 28 سبتمبر 1962"
+   ],
+   "facts": {
+    "المنصب": "أول رئيس للجمهورية العربية اليمنية"
+   },
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "muhammad-mahmoud-al-zubayri",
+   "name": "محمد محمود الزبيري",
+   "era": "1910–1965",
+   "summary": "شاعر وسياسي شارك في تأسيس حزب الأحرار في عدن عام 1944، وتولى وزارتي المعارف والتربية، واغتيل في برط عام 1965 أثناء مساعيه للمصالحة.",
+   "confidence": "موثق جيداً مع اختلافات جزئية",
+   "sources": [
+    "initiative967-zubayri",
+    "babtain-zubayri"
+   ],
+   "halls": [
+    "thinkers",
+    "national-figures"
+   ],
+   "events": [
+    "revolution-26-september-1962"
+   ],
+   "places": [
+    "sanaa-old-city",
+    "aden"
+   ],
+   "persons": [],
+   "documents": [],
+   "disputed": [
+    "يوم الاغتيال 31 مارس أو 1 أبريل 1965",
+    "سنة الميلاد 1910 أو 1919 في معجم البابطين"
+   ],
+   "facts": {
+    "اللقب": "أبو الأحرار"
+   },
+   "reviewed": "2026-12-23"
+  }
+ ],
+ "events": [
+  {
+   "id": "marib-dam-saba",
+   "name": "سد مأرب ومملكة سبأ",
+   "date": "الألف الأول قبل الميلاد",
+   "era": "الألف الأول قبل الميلاد",
+   "sort": -800,
+   "summary": "بنى السبئيون سداً على وادي أذنة قرب مأرب لتحويل سيول الأمطار إلى قنوات ري أنشأت واحة واسعة. ظل يُرمم قروناً، وأُدرجت معالم سبأ في مأرب على قائمة التراث العالمي عام 2023.",
+   "confidence": "موثق جزئياً في التواريخ المبكرة",
+   "sources": [
+    "unesco-saba"
+   ],
+   "halls": [
+    "ancient-yemen"
+   ],
+   "persons": [],
+   "places": [
+    "marib"
+   ],
+   "events": [],
+   "documents": [],
+   "disputed": [
+    "تاريخ أول بناء محل بحث أثري",
+    "ربط انهيار محدد بسيل العرم تفسير شائع لا حسم أثري"
+   ],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "revolution-26-september-1962",
+   "name": "ثورة 26 سبتمبر 1962",
+   "date": "26 سبتمبر 1962",
+   "era": "26 سبتمبر 1962",
+   "sort": 1962,
+   "summary": "أطاح ضباط جمهوريون بقيادة عبد الله السلال بالإمام محمد البدر وأعلنوا الجمهورية العربية اليمنية، فاندلعت الحرب الأهلية في الشمال حتى 1970 بدعم مصري للجمهوريين وسعودي للملكيين.",
+   "confidence": "موثق",
+   "sources": [
+    "wiki-sallal",
+    "cambridge-chronology"
+   ],
+   "halls": [
+    "september-26"
+   ],
+   "persons": [
+    "abdullah-al-sallal",
+    "ali-abdul-mughni",
+    "muhammad-mahmoud-al-zubayri"
+   ],
+   "places": [
+    "sanaa-old-city"
+   ],
+   "events": [],
+   "documents": [],
+   "disputed": [
+    "تسميتها ثورة أو انقلاباً خلاف تفسيري"
+   ],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "revolution-14-october-1963",
+   "name": "ثورة 14 أكتوبر 1963",
+   "date": "14 أكتوبر 1963",
+   "era": "14 أكتوبر 1963",
+   "sort": 1963,
+   "summary": "بدأ الكفاح المسلح ضد الوجود البريطاني بمواجهة في ردفان قُتل فيها راجح لبوزة، وانتهت المرحلة بانسحاب بريطانيا واستقلال اليمن الجنوبي في 30 نوفمبر 1967.",
+   "confidence": "موثق مع اختلاف تأريخي أجنبي",
+   "sources": [
+    "wiki-oct14",
+    "initiative967-labouza"
+   ],
+   "halls": [
+    "october-14"
+   ],
+   "persons": [
+    "rajih-labouza",
+    "qahtan-al-shaabi",
+    "faysal-al-shaabi"
+   ],
+   "places": [
+    "radfan",
+    "aden"
+   ],
+   "events": [],
+   "documents": [],
+   "disputed": [
+    "بعض المصادر الإنجليزية تؤرخ البداية بهجوم 10 ديسمبر 1963 في عدن"
+   ],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "yemen-unification-1990",
+   "name": "الوحدة اليمنية",
+   "date": "22 مايو 1990",
+   "era": "22 مايو 1990",
+   "sort": 1990,
+   "summary": "اندمجت الجمهورية العربية اليمنية وجمهورية اليمن الديمقراطية الشعبية لتشكيل الجمهورية اليمنية، وأصبحت صنعاء العاصمة.",
+   "confidence": "موثق",
+   "sources": [
+    "britannica-unification"
+   ],
+   "halls": [
+    "state-building"
+   ],
+   "persons": [],
+   "places": [
+    "sanaa-old-city",
+    "aden"
+   ],
+   "events": [],
+   "documents": [],
+   "disputed": [],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "sirwah-2016",
+   "name": "صرواح ومقتل عبدالرب الشدادي",
+   "date": "7 أكتوبر 2016",
+   "era": "7 أكتوبر 2016",
+   "sort": 2016,
+   "summary": "تذكر المصادر مقتل قائد المنطقة العسكرية الثالثة عبدالرب الشدادي في صرواح بمأرب في 7 أكتوبر 2016.",
+   "confidence": "موثق جزئياً",
+   "sources": [
+    "barran-shaddadi",
+    "marib360-shaddadi"
+   ],
+   "halls": [
+    "wars",
+    "battles-sites"
+   ],
+   "persons": [
+    "abdulrab-al-shaddadi"
+   ],
+   "places": [
+    "sirwah",
+    "marib"
+   ],
+   "events": [],
+   "documents": [],
+   "disputed": [],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  }
+ ],
+ "places": [
+  {
+   "id": "marib",
+   "name": "مأرب",
+   "era": "عاصمة سبأ؛ تراث عالمي 2023",
+   "summary": "كانت المركز الإداري والثقافي والاقتصادي لمملكة سبأ، وتضم معابد أوام وبران وصرواح وسد مأرب. أدرجتها اليونسكو عام 2023 على قائمة التراث العالمي وقائمة الخطر.",
+   "confidence": "موثق",
+   "sources": [
+    "unesco-saba"
+   ],
+   "x": 390,
+   "y": 215,
+   "halls": [
+    "ancient-yemen",
+    "cities"
+   ],
+   "persons": [],
+   "events": [],
+   "places": [],
+   "documents": [],
+   "disputed": [],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "sanaa-old-city",
+   "name": "مدينة صنعاء القديمة",
+   "era": "تراث عالمي 1986",
+   "summary": "مدينة جبلية تشتهر بأبراجها السكنية من الطين المدكوك والآجر المزخرف بالجص، وأُدرجت على قائمة التراث العالمي عام 1986 ثم قائمة الخطر عام 2015.",
+   "confidence": "موثق",
+   "sources": [
+    "unesco-sanaa"
+   ],
+   "x": 250,
+   "y": 205,
+   "halls": [
+    "cities"
+   ],
+   "persons": [],
+   "events": [],
+   "places": [],
+   "documents": [],
+   "disputed": [],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "aden",
+   "name": "عدن",
+   "era": "ميناء قديم؛ استقلال 1967",
+   "summary": "ميناء عند المدخل الشرقي للبحر الأحمر، احتلته بريطانيا عام 1839، ونال استقلاله ضمن اليمن الجنوبي عام 1967 وأصبح عاصمته حتى الوحدة.",
+   "confidence": "موثق",
+   "sources": [
+    "britannica-aden"
+   ],
+   "x": 215,
+   "y": 305,
+   "halls": [
+    "cities",
+    "october-14"
+   ],
+   "persons": [],
+   "events": [],
+   "places": [],
+   "documents": [],
+   "disputed": [],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "shibam-hadramawt",
+   "name": "شبام حضرموت",
+   "era": "تراث عالمي 1982",
+   "summary": "مدينة مسوّرة في وادي حضرموت ببيوت برجية طينية تصل إلى سبعة طوابق، لُقبت بمانهاتن الصحراء، وأُدرجت على قائمة التراث العالمي عام 1982.",
+   "confidence": "موثق",
+   "sources": [
+    "unesco-shibam"
+   ],
+   "x": 470,
+   "y": 255,
+   "halls": [
+    "cities",
+    "ancient-yemen"
+   ],
+   "persons": [],
+   "events": [],
+   "places": [],
+   "documents": [],
+   "disputed": [],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "radfan",
+   "name": "ردفان",
+   "era": "14 أكتوبر 1963",
+   "summary": "منطقة جبلية في لحج ارتبطت بمواجهة 14 أكتوبر 1963 ومقتل راجح لبوزة، بداية الكفاح المسلح ضد الوجود البريطاني في الذاكرة الوطنية.",
+   "confidence": "موثق جزئياً",
+   "sources": [
+    "initiative967-labouza",
+    "wiki-oct14"
+   ],
+   "x": 225,
+   "y": 285,
+   "halls": [
+    "october-14",
+    "battles-sites"
+   ],
+   "persons": [],
+   "events": [],
+   "places": [],
+   "documents": [],
+   "disputed": [],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "sirwah",
+   "name": "صرواح",
+   "era": "مأرب؛ 2016",
+   "summary": "منطقة في مأرب ارتبط اسمها قديماً بمعالم سبأ، وحديثاً بمقتل عبدالرب الشدادي عام 2016 بحسب المصادر المتاحة.",
+   "confidence": "موثق جزئياً",
+   "sources": [
+    "unesco-saba",
+    "barran-shaddadi"
+   ],
+   "x": 365,
+   "y": 225,
+   "halls": [
+    "battles-sites",
+    "cities"
+   ],
+   "persons": [],
+   "events": [],
+   "places": [],
+   "documents": [],
+   "disputed": [],
+   "facts": {},
+   "reviewed": "2026-12-23"
+  }
+ ],
+ "documents": [
+  {
+   "id": "methodology-charter",
+   "name": "ميثاق التوثيق والتحقق",
+   "era": "وثيقة منهجية للمتحف",
+   "summary": "وثيقة داخلية تحكم عمل المتحف: كل شخصية بملف موثق، وكل صورة بمصدر وحقوق، وكل حدث بخط زمني ومراجع، والاختلافات معلنة، وإعادة البناء موسومة.",
+   "confidence": "وثيقة مشروع",
+   "sources": [],
+   "halls": [
+    "verification",
+    "documents"
+   ],
+   "persons": [],
+   "events": [],
+   "places": [],
+   "documents": [],
+   "disputed": [],
+   "facts": {
+    "الحقوق": "وثيقة أصلية للمشروع"
+   },
+   "reviewed": "2026-12-23"
+  },
+  {
+   "id": "coverage-index",
+   "name": "فهرس تغطية الموسوعة",
+   "era": "وثيقة متابعة",
+   "summary": "فهرس يبين ما جُمع وما يزال قيد البحث: 9 شخصيات و5 أحداث و6 أماكن تأسيسية، و28 قاعة مؤسسة، والبحث مستمر في الصور والوثائق والمصادر الأولية.",
+   "confidence": "وثيقة مشروع",
+   "sources": [],
+   "halls": [
+    "verification",
+    "documents"
+   ],
+   "persons": [],
+   "events": [],
+   "places": [],
+   "documents": [],
+   "disputed": [],
+   "facts": {
+    "الحقوق": "وثيقة أصلية للمشروع"
+   },
+   "reviewed": "2026-12-23"
+  }
+ ],
+ "sources": [
+  {
+   "id": "yemeni-american",
+   "publisher": "اليمني الأميركي",
+   "title": "ثورة اليمن: علي عبدالمغني وتنظيم الضباط الأحرار",
+   "type": "صحفي/تاريخي",
+   "url": "https://yemeniamerican.com/%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%B9%D9%84%D9%8A-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D8%BA%D9%86%D9%8A-%D9%88%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B6%D8%A8%D8%A7/"
+  },
+  {
+   "id": "cambridge-chronology",
+   "publisher": "Cambridge University Press",
+   "title": "Regionalism and Rebellion in Yemen — chronology",
+   "type": "أكاديمي",
+   "url": "https://beckassets.blob.core.windows.net/product/preamble/9493206/9781107022157_intro_001.pdf"
+  },
+  {
+   "id": "initiative967-labouza",
+   "publisher": "مبادرة 967",
+   "title": "راجح غالب لبوزة",
+   "type": "ملف شخصية بمصادر معلنة",
+   "url": "https://967ye.com/yemeni-figures/rajih-ghalib-labouza"
+  },
+  {
+   "id": "barran-shaddadi",
+   "publisher": "برّان برس",
+   "title": "عبدالرب الشدادي.. مسيرة قائد صلب وإرث خالد",
+   "type": "صحفي/بروفايل",
+   "url": "https://barran.press/news/5751"
+  },
+  {
+   "id": "marib360-shaddadi",
+   "publisher": "مأرب 360",
+   "title": "عبدالرب الشدادي",
+   "type": "موسوعة محلية",
+   "url": "https://marib360.com/maribpedia/418/"
+  },
+  {
+   "id": "wiki-qahtan",
+   "publisher": "Wikipedia",
+   "title": "Qahtan al-Shaabi",
+   "type": "موسوعي ثانوي",
+   "url": "https://en.wikipedia.org/wiki/Qahtan_al-Shaabi"
+  },
+  {
+   "id": "rulers-qahtan",
+   "publisher": "Rulers.org",
+   "title": "Index Sh-Sl",
+   "type": "مرجع حكام",
+   "url": "https://www.rulers.org/indexs3.html"
+  },
+  {
+   "id": "wiki-faysal",
+   "publisher": "Wikipedia",
+   "title": "Faysal al-Shaabi",
+   "type": "موسوعي ثانوي",
+   "url": "https://en.wikipedia.org/wiki/Faysal_al-Shaabi"
+  },
+  {
+   "id": "independent-shaabi",
+   "publisher": "اندبندنت عربية",
+   "title": "قحطان وفيصل الشعبي",
+   "type": "صحفي",
+   "url": "https://www.independentarabia.com/node/662851/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D9%82%D8%AD%D8%B7%D8%A7%D9%86-%D9%88%D9%81%D9%8A%D8%B5%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%85%D9%86-%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B5%D8%A8%D9%8A%D8%AD%D8%A9-%D8%A5%D9%84%D9%89-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%A3%D8%B3%D9%88%D9%8A%D8%A9"
+  },
+  {
+   "id": "wiki-hamdi",
+   "publisher": "Wikipedia",
+   "title": "Ibrahim al-Hamdi",
+   "type": "موسوعي ثانوي",
+   "url": "https://en.wikipedia.org/wiki/Ibrahim_al-Hamdi"
+  },
+  {
+   "id": "ajnet-qushaibi",
+   "publisher": "الجزيرة نت — موسوعة",
+   "title": "القشيبي.. قائد فتح اغتياله أبواب صنعاء للحوثي",
+   "type": "موسوعي صحفي",
+   "url": "https://www.ajnet.me/encyclopedia/2016/6/29/%D8%A7%D9%84%D9%82%D8%B4%D9%8A%D8%A8%D9%8A-%D9%82%D8%A7%D8%A6%D8%AF-%D9%81%D8%AA%D8%AD-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D9%87-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1"
+  },
+  {
+   "id": "initiative967-qushaibi",
+   "publisher": "مبادرة 967",
+   "title": "حميد القشيبي",
+   "type": "ملف شخصية",
+   "url": "https://967ye.com/yemeni-figures/q5644466"
+  },
+  {
+   "id": "wiki-sallal",
+   "publisher": "Wikipedia",
+   "title": "Abdullah al-Sallal",
+   "type": "موسوعي ثانوي",
+   "url": "https://en.wikipedia.org/wiki/Abdullah_al-Sallal"
+  },
+  {
+   "id": "initiative967-zubayri",
+   "publisher": "مبادرة 967",
+   "title": "محمد محمود الزبيري: شاعر الأحرار",
+   "type": "ملف شخصية",
+   "url": "https://967ye.com/yemen-history/muhammad-mahmud-al-zubairi"
+  },
+  {
+   "id": "babtain-zubayri",
+   "publisher": "مؤسسة البابطين",
+   "title": "معجم البابطين — محمد الزبيري",
+   "type": "معجم",
+   "url": "https://www.almoajam.org/lists/inner/6857"
+  },
+  {
+   "id": "wiki-oct14",
+   "publisher": "Wikipedia",
+   "title": "14 October Revolution",
+   "type": "موسوعي ثانوي",
+   "url": "https://en.wikipedia.org/wiki/14_October_Revolution"
+  },
+  {
+   "id": "britannica-unification",
+   "publisher": "Encyclopaedia Britannica",
+   "title": "When was Yemen unified?",
+   "type": "موسوعي",
+   "url": "https://www.britannica.com/question/When-was-Yemen-unified"
+  },
+  {
+   "id": "unesco-saba",
+   "publisher": "UNESCO",
+   "title": "Landmarks of the Ancient Kingdom of Saba, Marib",
+   "type": "رسمي دولي",
+   "url": "https://whc.unesco.org/en/list/1700/"
+  },
+  {
+   "id": "unesco-sanaa",
+   "publisher": "UNESCO",
+   "title": "Old City of Sana'a",
+   "type": "رسمي دولي",
+   "url": "https://whc.unesco.org/en/list/385/"
+  },
+  {
+   "id": "britannica-aden",
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Aden",
+   "type": "موسوعي",
+   "url": "https://www.britannica.com/place/Aden"
+  },
+  {
+   "id": "unesco-shibam",
+   "publisher": "UNESCO",
+   "title": "Old Walled City of Shibam",
+   "type": "رسمي دولي",
+   "url": "https://whc.unesco.org/en/list/192/"
+  }
+ ],
+ "schema": {
+  "persons": [],
+  "events": [],
+  "places": [],
+  "sources": [],
+  "media": [],
+  "relations": [],
+  "chapters": [],
+  "claims": [],
+  "revisions": [],
+  "users": [],
+  "roles": [],
+  "audit_logs": []
+ }
+}

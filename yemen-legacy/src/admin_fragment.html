@@ -1,0 +1,47 @@
+<main><p class="kicker">لوحة الإدارة والأرشفة والمراجعة</p><h1>إدارة محتوى المتحف</h1>
+<p class="lead">إدارة محلية آمنة بلا خادم: السجلات تُحرر هنا وتُحفظ في متصفحك، ثم تُصدَّر JSON لدمجها في بيانات المنصة وإعادة البناء. لا كلمات مرور ولا مفاتيح داخل الموقع، ولا نشر مباشر من المتصفح.</p>
+<div id="gate"><label for="pin">رمز دخول محلي تختاره أول مرة (يحفظ بصمته في متصفحك فقط)</label>
+<input id="pin" type="password" autocomplete="current-password"><p><button class="btn primary" id="enter">دخول</button></p>
+<p class="muted" id="gateMsg"></p></div>
+<div id="panel" hidden>
+<label for="kind">نوع السجل</label><select id="kind"><option value="persons">شخصية</option><option value="events">حدث</option><option value="places">مكان</option><option value="documents">وثيقة</option></select>
+<label for="rid">المعرف الإنجليزي</label><input id="rid" placeholder="example-id">
+<label for="rname">الاسم</label><input id="rname">
+<label for="rera">الحقبة / التاريخ</label><input id="rera">
+<label for="rsum">الملخص الموثق</label><textarea id="rsum" rows="4"></textarea>
+<label for="rconf">درجة التحقق</label><select id="rconf"><option>قيد التحقق</option><option>موثق جزئياً</option><option>موثق</option><option>متعدد الروايات</option></select>
+<label for="rstatus">حالة المراجعة</label><select id="rstatus"><option>مسودة</option><option>قيد المراجعة</option><option>معتمد للنشر</option></select>
+<p><button class="btn primary" id="save">حفظ السجل محلياً</button> <button class="btn" id="export">تصدير JSON</button>
+<label class="btn" for="importFile">استيراد JSON</label><input id="importFile" type="file" accept="application/json" hidden></p>
+<h2>سجلاتك المحلية وسجل التعديلات</h2><div id="list"></div><h3>سجل التدقيق</h3><ul id="audit"></ul></div></main>
+<script>
+const $=id=>document.getElementById(id);
+async function hash(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));
+return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+$('enter').onclick=async()=>{const pin=$('pin').value;if(pin.length<4){$('gateMsg').textContent='اختر رمزاً من 4 خانات على الأقل.';return}
+const h=await hash(pin),saved=localStorage.getItem('yl-admin-hash');
+if(!saved){localStorage.setItem('yl-admin-hash',h);$('gateMsg').textContent='حُفظ رمزك المحلي. تذكر: هذا قفل متصفح، لا حماية خادم.'}
+else if(saved!==h){$('gateMsg').textContent='رمز غير صحيح.';return}
+$('gate').hidden=true;$('panel').hidden=false;render()};
+function db(){return JSON.parse(localStorage.getItem('yl-admin-db')||'{"records":[],"audit":[]}')}
+function saveDb(d){localStorage.setItem('yl-admin-db',JSON.stringify(d))}
+function render(){const d=db();$('list').innerHTML=d.records.length?d.records.map((r,i)=>
+`<p><b>${r.name}</b> (${r.kind}/${r.id}) — ${r.confidence} — ${r.status} <button class="btn" data-del="${i}">حذف محلي</button></p>`).join(''):'<p class="muted">لا سجلات محلية بعد.</p>';
+$('audit').innerHTML=d.audit.slice(-12).reverse().map(a=>`<li>${a}</li>`).join('');
+document.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const d=db();const r=d.records.splice(+b.dataset.del,1)[0];
+d.audit.push(new Date().toISOString()+' حذف محلي '+r.kind+'/'+r.id);saveDb(d);render()})}
+$('save').onclick=()=>{const rec={kind:$('kind').value,id:$('rid').value.trim(),name:$('rname').value.trim(),
+era:$('rera').value.trim(),summary:$('rsum').value.trim(),confidence:$('rconf').value,status:$('rstatus').value,
+reviewed:new Date().toISOString().slice(0,10)};
+if(!/^[a-z0-9-]+$/.test(rec.id)||!rec.name||!rec.summary){alert('المعرف الإنجليزي والاسم والملخص مطلوبة.');return}
+const d=db();const i=d.records.findIndex(r=>r.kind===rec.kind&&r.id===rec.id);
+if(i>=0)d.records[i]=rec;else d.records.push(rec);
+d.audit.push(new Date().toISOString()+' حفظ '+rec.kind+'/'+rec.id+' بحالة '+rec.status);saveDb(d);render()};
+$('export').onclick=()=>{const a=document.createElement('a');
+a.href=URL.createObjectURL(new Blob([JSON.stringify(db(),null,2)],{type:'application/json'}));
+a.download='yemen-legacy-admin-export.json';a.click()};
+$('importFile').onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());
+if(!Array.isArray(d.records))throw 0;d.audit=d.audit||[];d.audit.push(new Date().toISOString()+' استيراد JSON');
+saveDb(d);render()}catch(_){alert('ملف غير صالح.')}};
+window.__admin={db};
+</script>

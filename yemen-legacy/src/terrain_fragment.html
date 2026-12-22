@@ -1,0 +1,41 @@
+<main><p class="kicker">قاعة الحروب والمواقع</p><h1>من ردفان إلى مأرب وصرواح</h1>
+<p class="lead">تضاريس رمزية وطبقات معلومات موثقة بلا مسارات مختلقة. <span class="tag">إعادة بناء فنية — ليست خريطة مساحية</span></p>
+<div class="terrain-wrap"><canvas id="terrain" aria-label="تضاريس ثلاثية الأبعاد رمزية"></canvas>
+<div id="fb" style="display:none;position:absolute;inset:0;place-items:center;text-align:center;padding:30px"><div><h3>وضع العرض الخفيف</h3><p>تعذر WebGL أو فُعّل تقليل الحركة. المعلومات متاحة كاملة أدناه.</p></div></div></div>
+<p><button class="btn place" data-k="radfan">ردفان 1963</button> <button class="btn place" data-k="marib">مأرب 2015</button> <button class="btn place" data-k="sirwah">صرواح 2016</button></p>
+<div id="info" aria-live="polite"></div>
+<div class="timeline"><article><time>14 أكتوبر 1963</time><h3>ردفان</h3><p>مواجهة مرتبطة براجح لبوزة، تفاصيلها متعددة الروايات.</p></article>
+<article><time>أبريل 2015</time><h3>مأرب</h3><p>تعيين عبدالرب الشدادي قائداً للمنطقة العسكرية الثالثة.</p></article>
+<article><time>7 أكتوبر 2016</time><h3>صرواح</h3><p>مقتل عبدالرب الشدادي بحسب المصادر المتاحة.</p></article></div></main>
+<script type="module">
+const info={radfan:["ردفان — 14 أكتوبر 1963","مواجهة مرتبطة براجح بن غالب لبوزة؛ التفاصيل الدقيقة روايات محلية لاحقة.",[-7,5,11]],
+marib:["مأرب — أبريل 2015","تعيين عبدالرب الشدادي قائداً للمنطقة العسكرية الثالثة.",[0,6,12]],
+sirwah:["صرواح — 7 أكتوبر 2016","مقتل عبدالرب الشدادي؛ صيغة رتبته النهائية تختلف بين المصادر.",[7,5,11]]};
+let camTarget=null;
+function set(k){document.getElementById('info').innerHTML=`<h3>${info[k][0]}</h3><p>${info[k][1]}</p>`;
+if(camTarget)camTarget.set(...info[k][2])}
+document.querySelectorAll('.place').forEach(b=>b.onclick=()=>set(b.dataset.k));set('radfan');
+const canvas=document.getElementById('terrain');
+async function init(){if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.getElementById('fb').style.display='grid';canvas.style.display='none';return}
+let THREE;try{THREE=await import('./assets/three.module.min.js')}catch(e){document.getElementById('fb').style.display='grid';return}
+let renderer;try{renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true})}catch(e){document.getElementById('fb').style.display='grid';canvas.style.display='none';return}
+const scene=new THREE.Scene();scene.fog=new THREE.Fog(0x080706,14,34);
+const cam=new THREE.PerspectiveCamera(48,1,.1,100);cam.position.set(-7,5,11);camTarget=new THREE.Vector3(-7,5,11);
+const geo=new THREE.PlaneGeometry(26,15,110,64),pos=geo.attributes.position;
+for(let i=0;i<pos.count;i++){const x=pos.getX(i),y=pos.getY(i);
+pos.setZ(i,Math.abs(Math.sin(x*.7+y*.35))*1.2+Math.abs(Math.cos(y*.9-x*.25))*.8+Math.exp(-((x+6)**2+(y-1)**2)/7)*3+Math.exp(-((x-5)**2+(y+1)**2)/9)*2.5)}
+geo.computeVertexNormals();
+const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:0x6f4a26,roughness:.85,metalness:.25,flatShading:true}));
+mesh.rotation.x=-Math.PI/2.25;scene.add(mesh);
+const wire=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({color:0xe6c47c,wireframe:true,transparent:true,opacity:.08}));
+wire.rotation.copy(mesh.rotation);wire.position.y=.03;scene.add(wire);
+scene.add(new THREE.AmbientLight(0xffe2b0,.55));
+const sun=new THREE.DirectionalLight(0xffd9a0,2.4);sun.position.set(-6,9,5);scene.add(sun);
+[[-6,2.2,1],[0,2.4,-1],[5,2.1,1]].forEach(p=>{const m=new THREE.Mesh(new THREE.SphereGeometry(.17,24,24),new THREE.MeshBasicMaterial({color:0xf0d9a0}));m.position.set(...p);scene.add(m)});
+function resize(){const r=canvas.parentElement.getBoundingClientRect();renderer.setSize(r.width,r.height,false);
+renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));cam.aspect=r.width/r.height;cam.updateProjectionMatrix()}
+resize();addEventListener('resize',resize);window.__terrain={ready:true};
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(canvas);
+(function loop(){requestAnimationFrame(loop);if(!vis)return;cam.position.lerp(camTarget,.035);cam.lookAt(0,0,0);renderer.render(scene,cam)})()}
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();init()}},{rootMargin:'300px'}).observe(canvas);
+</script>

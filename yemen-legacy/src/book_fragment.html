@@ -1,0 +1,30 @@
+<main style="text-align:center"><p class="kicker">المخطوطة الحية</p><h1>كتاب ذاكرة اليمن</h1>
+<p class="lead" style="margin:auto">يُقلَّب من اليمين إلى اليسار بالسحب والأسهم والأزرار، مع وضع قراءة كامل.</p>
+<div class="bookstage" id="stage" tabindex="0" aria-label="كتاب تفاعلي"><div class="book">
+<article class="page right" id="pr"></article><article class="page left" id="pl"></article>
+<div class="leaf" id="leaf" hidden><article class="page face" id="lf"></article><article class="page face back" id="lb"></article></div></div></div>
+<p><button class="btn" id="prev">السابق</button> <span id="state" aria-live="polite"></span> <button class="btn primary" id="next">التالي</button>
+<button class="btn" id="readBtn" aria-expanded="false">وضع القراءة</button></p><div id="reading" style="display:none;text-align:right;max-width:760px;margin:auto"></div></main>
+<script src="assets/gsap.min.js"></script><script>
+const pages=[["ذاكرة اليمن","مخطوطة تجمع الشخصية والحدث والمكان والمصدر، وتعلن اختلاف الروايات."],
+["علي عبدالمغني","ارتبط بتنظيم الضباط الأحرار وأحداث 26 سبتمبر 1962، وقُتل في حريب بمأرب في أكتوبر 1962."],
+["راجح بن غالب لبوزة","في قلب مواجهة 14 أكتوبر 1963 في ردفان، وتفاصيل المعركة متعددة الروايات."],
+["عبدالرب الشدادي","قائد المنطقة العسكرية الثالثة من أبريل 2015، وقُتل في صرواح في 7 أكتوبر 2016."],
+["قاعدة الذاكرة","كل اسم بمصدره، وكل صورة بحقوقها، وكل إعادة بناء موسومة."]];
+let cur=0,flip=false;const $=id=>document.getElementById(id);
+const H=i=>`<p class="kicker">YEMEN LEGACY</p><h3>${pages[i][0]}</h3><p>${pages[i][1]}</p><span class="pnum" dir="ltr">${i+1} / ${pages.length}</span>`;
+function render(){$('pr').innerHTML=H(cur);$('pl').innerHTML=H(Math.min(cur+1,pages.length-1));
+$('state').textContent=`الصفحة ${cur+1} من ${pages.length}`;$('prev').disabled=cur===0;$('next').disabled=cur===pages.length-1}
+function go(d){if(flip)return;const n=cur+d;if(n<0||n>=pages.length)return;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){cur=n;render();return}flip=true;
+const leaf=$('leaf');leaf.hidden=false;$('lf').innerHTML=H(d>0?cur:n);$('lb').innerHTML=H(d>0?n:cur);
+const m=innerWidth<=760;gsap.fromTo(leaf,{rotateY:d>0?0:(m?-180:180)},{rotateY:d>0?(m?-180:180):0,duration:.95,ease:'power2.inOut',
+onComplete:()=>{cur=n;leaf.hidden=true;gsap.set(leaf,{rotateY:0});flip=false;render()}})}
+$('next').onclick=()=>go(1);$('prev').onclick=()=>go(-1);render();
+$('stage').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(1);if(e.key==='ArrowRight')go(-1)});
+let tx=null;$('stage').addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+$('stage').addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>45)go(d<0?1:-1);tx=null},{passive:true});
+$('reading').innerHTML=pages.map((p,i)=>`<h3>${i+1}. ${p[0]}</h3><p>${p[1]}</p>`).join('');
+$('readBtn').onclick=e=>{const r=$('reading'),on=r.style.display==='none';r.style.display=on?'block':'none';e.target.setAttribute('aria-expanded',on)};
+window.__book={get page(){return cur},go};
+</script>

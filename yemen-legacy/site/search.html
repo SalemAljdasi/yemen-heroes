@@ -1,0 +1,69 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>البحث الشامل | ذاكرة اليمن</title>
+<meta name="description" content="YEMEN LEGACY — متحف وطني رقمي لتاريخ اليمن وشخصياته وأحداثه ووثائقه، بمصادر قابلة للمراجعة.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>ذ</text></svg>">
+<style>
+@font-face{font-family:Amiri;src:url(assets/Amiri-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:PlexAr;src:url(assets/IBMPlexSansArabic-Regular.ttf);font-display:swap}
+@font-face{font-family:PlexAr;src:url(assets/IBMPlexSansArabic-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Cinzel;src:url(assets/Cinzel.ttf);font-display:swap}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b0908;color:#eadfc8;font-family:PlexAr,system-ui,sans-serif;line-height:1.9}
+a{color:#f0cf8a}button,input,select,textarea{font:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #f0cf8a;outline-offset:2px}
+nav{position:sticky;top:0;z-index:50;display:flex;gap:14px;align-items:center;justify-content:space-between;padding:12px 5vw;background:#0b0908ee;backdrop-filter:blur(8px);border-bottom:1px solid #8a623955}
+.brand{font-family:Amiri,serif;font-size:24px;color:#f3e7cf;text-decoration:none}.brand span{font-family:Cinzel,serif;font-size:12px;letter-spacing:.3em;color:#c9a45c}
+nav .links{display:flex;gap:6px;flex-wrap:wrap}nav .links a{color:#eadfc8;text-decoration:none;padding:5px 11px;border:1px solid #8a623955;border-radius:999px;font-size:14px}
+main{max-width:1180px;margin:auto;padding:44px 5vw 80px}
+h1,h2,h3{font-family:Amiri,serif;line-height:1.3;color:#f3e7cf}h1{font-size:clamp(38px,6vw,68px);margin:.2em 0}h2{font-size:clamp(28px,4vw,44px)}
+.kicker{color:#c9a45c;font-weight:700}.muted{color:#b9a67f}.lead{font-size:19px;color:#d8c9a8;max-width:820px}
+.hero{min-height:88svh;display:flex;flex-direction:column;justify-content:center;text-align:center;align-items:center;background:radial-gradient(60% 50% at 50% 40%,#2a1c0f,#0b0908 70%);padding:60px 5vw}
+.hero h1{font-size:clamp(56px,11vw,124px);margin:0}.latin{font-family:Cinzel,serif;letter-spacing:.42em;color:#c9a45c;direction:ltr}
+#yemenPath{fill:#c9a45c14;stroke:#e6c47c;stroke-width:2.5;filter:drop-shadow(0 0 10px #c9a45c99)}
+.btn{display:inline-block;background:linear-gradient(180deg,#3a2812,#211609);color:#f3e7cf;border:1px solid #8a6239;border-radius:999px;padding:10px 22px;text-decoration:none}
+.btn.primary{background:linear-gradient(180deg,#8a6239,#5d3d1e)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:26px 0}
+.card{border:1px solid #8a623966;background:linear-gradient(160deg,#1c130a,#100b06);padding:22px;text-decoration:none;color:#eadfc8;display:block;transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-4px);border-color:#c9a45c}.card h3{margin:.2em 0}.card .era{color:#c9a45c;font-size:14px}
+.tag{display:inline-block;border:1px solid #c9a45c88;color:#f0d9a0;border-radius:999px;padding:2px 12px;font-size:13px}
+.chip{display:inline-block;border:1px solid #8a6239;border-radius:999px;padding:3px 13px;margin:3px;text-decoration:none}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:24px 0}
+.fact{border-top:2px solid #8a6239;background:#ffffff08;padding:16px}.fact b{color:#c9a45c;display:block}
+.medallion{width:190px;aspect-ratio:1;border-radius:50%;border:2px solid #c9a45c;display:grid;place-items:center;font-family:Amiri,serif;font-size:84px;color:#f0d9a0;background:radial-gradient(circle,#6e142355,#0006);margin:20px auto}
+.portrait{border:1px solid #8a6239;padding:26px;text-align:center;background:linear-gradient(160deg,#241708,#100b06);max-width:420px}
+.timeline{border-inline-start:2px solid #8a6239;margin:30px 10px;padding-inline-start:26px}
+.timeline article{position:relative;margin-bottom:30px}.timeline article:before{content:"";width:13px;height:13px;border-radius:50%;background:#c9a45c;position:absolute;inset-inline-start:-34px;top:10px}
+.timeline time{color:#c9a45c;font-weight:700}
+input[type=search],input,select,textarea{background:#17100a;color:#eadfc8;border:1px solid #8a6239;border-radius:10px;padding:10px 14px;width:100%}
+label{display:block;margin:14px 0 4px;color:#f0d9a0}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #8a623955;padding:10px;text-align:right}
+.musnad{letter-spacing:.35em;color:#8a6239;font-size:20px;text-align:center}
+.sanaani{height:26px;background:repeating-linear-gradient(90deg,#8a6239 0 3px,transparent 3px 26px),repeating-linear-gradient(0deg,#c9a45c55 0 2px,transparent 2px 13px);opacity:.55}
+.verse{font-family:Amiri,serif;font-size:clamp(22px,3.4vw,34px);line-height:2;color:#f0d9a0;text-align:center}
+.sea{fill:#7fb3c8;font-size:17px;font-family:PlexAr}.city{fill:#eadfc8;font-size:15px;font-family:PlexAr}
+footer{padding:40px 5vw;border-top:1px solid #8a623944;color:#b9a67f}
+.bookstage{perspective:1800px;max-width:920px;margin:30px auto}.book{position:relative;display:grid;grid-template-columns:1fr 1fr;filter:drop-shadow(0 45px 55px #000)}
+.page{min-height:460px;background:linear-gradient(100deg,#e2d0a6,#f2e7c9 45%,#d8c295);color:#17110b;padding:40px 36px;position:relative}
+.page h3{color:#17110b;font-size:34px}.pnum{position:absolute;bottom:18px;color:#7a5a2e;font-weight:700}
+.leaf{position:absolute;top:0;bottom:0;right:0;width:50%;transform-origin:left center;transform-style:preserve-3d;z-index:5;pointer-events:none}
+.leaf .face{position:absolute;inset:0;backface-visibility:hidden}.leaf .back{transform:rotateY(180deg)}
+.terrain-wrap{position:relative;height:60svh;min-height:420px;border:1px solid #8a623955;background:radial-gradient(60% 80% at 50% 100%,#3a2110,#080706 70%)}
+#terrain{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:760px){nav .links a:nth-child(n+5){display:none}.book{grid-template-columns:1fr}.page.left{display:none}.leaf{width:100%;transform-origin:right center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav><a class="brand" href="index.html">ذاكرة اليمن <span>YEMEN LEGACY</span></a>
+<div class="links"><a href="halls/index.html">القاعات</a><a href="persons/index.html">الشخصيات</a>
+<a href="events/index.html">الأحداث</a><a href="places/index.html">الأماكن</a>
+<a href="timeline.html">الخط الزمني</a><a href="map.html">الخريطة</a>
+<a href="search.html">البحث</a><a href="book.html">الكتاب الحي</a><a href="terrain.html">التضاريس</a><a href="relations.html">العلاقات</a><a href="sources.html">المصادر</a><a href="admin.html">الإدارة</a></div></nav>
+<main><p class="kicker">البحث الشامل</p><h1>ابحث في ذاكرة اليمن</h1>
+<label for="q">اسم شخصية أو حدث أو مكان</label><input type="search" id="q" placeholder="مثال: ردفان، عبدالمغني، مأرب" autocomplete="off">
+<div id="results" class="grid" aria-live="polite"></div></main>
+<script>const IDX=[{"name": "علي محمد حسين عبدالمغني", "kind": "persons", "url": "persons/ali-abdul-mughni.html", "text": "ضابط ومنظّم ارتبط اسمه بتنظيم الضباط الأحرار وبأحداث قيام الجمهورية العربية اليمنية في 26 سبتمبر 1962، ثم قُتل في أكتوبر 1962 أثناء حملة عسكرية في حريب بمأرب. 26 سبتمبر 1962"}, {"name": "راجح بن غالب لبوزة", "kind": "persons", "url": "persons/rajih-labouza.html", "text": "تضعه المصادر المتاحة في قلب مواجهة 14 أكتوبر 1963 في ردفان، بداية الكفاح المسلح ضد الوجود البريطاني في الجنوب. تفاصيل المعركة الدقيقة تعتمد غالباً على روايات محلية لاحقة. 14 أكتوبر 1963"}, {"name": "عبدالرب قاسم أحمد الشدادي", "kind": "persons", "url": "persons/abdulrab-al-shaddadi.html", "text": "تذكر المصادر تعيينه قائداً للمنطقة العسكرية الثالثة في أبريل 2015 وقيادته عمليات مأرب، ومقتله في 7 أكتوبر 2016 في صرواح. 2015–2016"}, {"name": "قحطان محمد الشعبي", "kind": "persons", "url": "persons/qahtan-al-shaabi.html", "text": "قائد الجبهة القومية للتحرير وأول رئيس لليمن الجنوبي عند الاستقلال في 30 نوفمبر 1967. أُطيح به في حركة 22 يونيو 1969 وخلفه سالم ربيع علي. 1920–1981"}, {"name": "فيصل عبد اللطيف الشعبي", "kind": "persons", "url": "persons/faysal-al-shaabi.html", "text": "قيادي في الجبهة القومية ووزير اقتصاد بعد استقلال 1967، ثم أول رئيس وزراء لليمن الجنوبي من 6 أبريل إلى 22 يونيو 1969. قُتل في عدن عام 1970 بعد احتجازه. 1935/1936–1970"}, {"name": "إبراهيم الحمدي", "kind": "persons", "url": "persons/ibrahim-al-hamdi.html", "text": "ضابط تولى رئاسة الجمهورية العربية اليمنية بعد حركة 13 يونيو 1974، ودفع إصلاحات إدارية وتنموية. اغتيل في صنعاء في 11 أكتوبر 1977. 1943–1977"}, {"name": "حميد بن حميد منصور القشيبي", "kind": "persons", "url": "persons/hamid-al-qushaibi.html", "text": "قائد اللواء 310 مدرع بعمران، ومن القادة المؤيدين لثورة الشباب عام 2011. قُتل في يوليو 2014 أثناء سيطرة الحوثيين على عمران. توفي 2014"}, {"name": "عبد الله يحيى السلال", "kind": "persons", "url": "persons/abdullah-al-sallal.html", "text": "ضابط قاد حركة 26 سبتمبر 1962 التي أعلنت الجمهورية العربية اليمنية، وتولى رئاستها حتى أُطيح به في 5 نوفمبر 1967. 1917–1994"}, {"name": "محمد محمود الزبيري", "kind": "persons", "url": "persons/muhammad-mahmoud-al-zubayri.html", "text": "شاعر وسياسي شارك في تأسيس حزب الأحرار في عدن عام 1944، وتولى وزارتي المعارف والتربية، واغتيل في برط عام 1965 أثناء مساعيه للمصالحة. 1910–1965"}, {"name": "سد مأرب ومملكة سبأ", "kind": "events", "url": "events/marib-dam-saba.html", "text": "بنى السبئيون سداً على وادي أذنة قرب مأرب لتحويل سيول الأمطار إلى قنوات ري أنشأت واحة واسعة. ظل يُرمم قروناً، وأُدرجت معالم سبأ في مأرب على قائمة التراث العالمي عام 2023. الألف الأول قبل الميلاد"}, {"name": "ثورة 26 سبتمبر 1962", "kind": "events", "url": "events/revolution-26-september-1962.html", "text": "أطاح ضباط جمهوريون بقيادة عبد الله السلال بالإمام محمد البدر وأعلنوا الجمهورية العربية اليمنية، فاندلعت الحرب الأهلية في الشمال حتى 1970 بدعم مصري للجمهوريين وسعودي للملكيين. 26 سبتمبر 1962"}, {"name": "ثورة 14 أكتوبر 1963", "kind": "events", "url": "events/revolution-14-october-1963.html", "text": "بدأ الكفاح المسلح ضد الوجود البريطاني بمواجهة في ردفان قُتل فيها راجح لبوزة، وانتهت المرحلة بانسحاب بريطانيا واستقلال اليمن الجنوبي في 30 نوفمبر 1967. 14 أكتوبر 1963"}, {"name": "الوحدة اليمنية", "kind": "events", "url": "events/yemen-unification-1990.html", "text": "اندمجت الجمهورية العربية اليمنية وجمهورية اليمن الديمقراطية الشعبية لتشكيل الجمهورية اليمنية، وأصبحت صنعاء العاصمة. 22 مايو 1990"}, {"name": "صرواح ومقتل عبدالرب الشدادي", "kind": "events", "url": "events/sirwah-2016.html", "text": "تذكر المصادر مقتل قائد المنطقة العسكرية الثالثة عبدالرب الشدادي في صرواح بمأرب في 7 أكتوبر 2016. 7 أكتوبر 2016"}, {"name": "مأرب", "kind": "places", "url": "places/marib.html", "text": "كانت المركز الإداري والثقافي والاقتصادي لمملكة سبأ، وتضم معابد أوام وبران وصرواح وسد مأرب. أدرجتها اليونسكو عام 2023 على قائمة التراث العالمي وقائمة الخطر. عاصمة سبأ؛ تراث عالمي 2023"}, {"name": "مدينة صنعاء القديمة", "kind": "places", "url": "places/sanaa-old-city.html", "text": "مدينة جبلية تشتهر بأبراجها السكنية من الطين المدكوك والآجر المزخرف بالجص، وأُدرجت على قائمة التراث العالمي عام 1986 ثم قائمة الخطر عام 2015. تراث عالمي 1986"}, {"name": "عدن", "kind": "places", "url": "places/aden.html", "text": "ميناء عند المدخل الشرقي للبحر الأحمر، احتلته بريطانيا عام 1839، ونال استقلاله ضمن اليمن الجنوبي عام 1967 وأصبح عاصمته حتى الوحدة. ميناء قديم؛ استقلال 1967"}, {"name": "شبام حضرموت", "kind": "places", "url": "places/shibam-hadramawt.html", "text": "مدينة مسوّرة في وادي حضرموت ببيوت برجية طينية تصل إلى سبعة طوابق، لُقبت بمانهاتن الصحراء، وأُدرجت على قائمة التراث العالمي عام 1982. تراث عالمي 1982"}, {"name": "ردفان", "kind": "places", "url": "places/radfan.html", "text": "منطقة جبلية في لحج ارتبطت بمواجهة 14 أكتوبر 1963 ومقتل راجح لبوزة، بداية الكفاح المسلح ضد الوجود البريطاني في الذاكرة الوطنية. 14 أكتوبر 1963"}, {"name": "صرواح", "kind": "places", "url": "places/sirwah.html", "text": "منطقة في مأرب ارتبط اسمها قديماً بمعالم سبأ، وحديثاً بمقتل عبدالرب الشدادي عام 2016 بحسب المصادر المتاحة. مأرب؛ 2016"}, {"name": "ميثاق التوثيق والتحقق", "kind": "documents", "url": "documents/methodology-charter.html", "text": "وثيقة داخلية تحكم عمل المتحف: كل شخصية بملف موثق، وكل صورة بمصدر وحقوق، وكل حدث بخط زمني ومراجع، والاختلافات معلنة، وإعادة البناء موسومة. وثيقة منهجية للمتحف"}, {"name": "فهرس تغطية الموسوعة", "kind": "documents", "url": "documents/coverage-index.html", "text": "فهرس يبين ما جُمع وما يزال قيد البحث: 9 شخصيات و5 أحداث و6 أماكن تأسيسية، و28 قاعة مؤسسة، والبحث مستمر في الصور والوثائق والمصادر الأولية. وثيقة متابعة"}];
+const norm=s=>s.replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase();
+const q=document.getElementById('q'),r=document.getElementById('results');
+function run(){const v=norm(q.value.trim());const hits=v?IDX.filter(x=>norm(x.name+' '+x.text).includes(v)):IDX;
+r.innerHTML=hits.length?hits.map(x=>`<a class="card" href="${x.url}"><h3>${x.name}</h3><p>${x.text.slice(0,140)}</p></a>`).join(''):'<p>لا نتائج موثقة بهذا الاسم بعد.</p>'}
+q.addEventListener('input',run);run();</script>
+<footer>YEMEN LEGACY — ذاكرة اليمن. كل شخصية بملف موثق، وكل صورة بمصدر وحقوق، وكل حدث بخط زمني ومراجع. إعادة البناء الفنية موسومة دائماً ولا تُنسب إلى الأرشيف.</footer>
+</body></html>
