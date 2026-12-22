@@ -1,0 +1,46 @@
+import { createRequire } from 'node:module';
+const require=createRequire('/home/hatch/workspace/custom-skills/a11y-audit/package.json');
+const {chromium}=require('playwright-core');const AxeBuilder=require('@axe-core/playwright').default;
+const exe='/home/hatch/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome';
+const browser=await chromium.launch({executablePath:exe,args:['--no-sandbox','--use-gl=swiftshader']});
+const base='http://127.0.0.1:8942/';let fail=0;const log=[];
+const check=(n,v)=>{log.push(`${v?'PASS':'FAIL'} ${n}`);if(!v)fail++};
+let ctx=await browser.newContext({viewport:{width:1280,height:900}});
+let page=await ctx.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
+page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+const t0=Date.now();await page.goto(base,{waitUntil:'load'});const loadMs=Date.now()-t0;await page.waitForTimeout(2500);
+await page.screenshot({path:'/home/hatch/workspace/yemen-legacy-platform/tests/home.png'});
+check('home rtl+halls',await page.evaluate(()=>document.documentElement.dir==='rtl'&&document.querySelectorAll('#halls .card').length>=28));
+// crawl internal links
+const links=await page.evaluate(async()=>{const seen=new Set(['/']);const q=['/'];const bad=[];
+while(q.length&&seen.size<90){const u=q.shift();try{const r=await fetch(u);if(!r.ok){bad.push(u+':'+r.status);continue}
+const t=await r.text();const d=new DOMParser().parseFromString(t,'text/html');
+for(const a of d.querySelectorAll('a[href]')){const h=new URL(a.getAttribute('href'),location.origin+u);
+if(h.origin===location.origin&&h.pathname.endsWith('.html')&&!seen.has(h.pathname)){seen.add(h.pathname);q.push(h.pathname)}}}
+catch(e){bad.push(u+':err')}}return{count:seen.size,bad}});
+check('crawl >=60 pages no bad links',links.count>=60&&links.bad.length===0);
+log.push(' crawled='+links.count+' bad='+JSON.stringify(links.bad));
+await page.goto(base+'persons/ali-abdul-mughni.html');await page.waitForTimeout(500);
+await page.screenshot({path:'/home/hatch/workspace/yemen-legacy-platform/tests/person.png'});
+check('person sources+dispute',await page.evaluate(()=>document.body.innerText.includes('مواضع الاختلاف')&&document.querySelectorAll('.sources a').length>=2));
+await page.goto(base+'search.html');await page.fill('#q','ردفان');await page.waitForTimeout(300);
+check('search radfan',await page.evaluate(()=>document.querySelectorAll('#results .card').length>=2));
+await page.goto(base+'book.html');await page.waitForTimeout(500);await page.click('#next');await page.waitForTimeout(1300);
+check('book flip',await page.evaluate(()=>window.__book.page===1));
+await page.goto(base+'terrain.html');await page.waitForTimeout(3000);
+await page.screenshot({path:'/home/hatch/workspace/yemen-legacy-platform/tests/terrain.png'});
+check('terrain webgl',await page.evaluate(()=>!!window.__terrain?.ready));
+await page.goto(base+'admin.html');await page.fill('#pin','1234');await page.click('#enter');await page.waitForTimeout(400);
+await page.fill('#rid','test-person');await page.fill('#rname','شخصية اختبار');await page.fill('#rsum','ملخص اختبار موثق');
+await page.click('#save');await page.waitForTimeout(300);
+check('admin save+audit',await page.evaluate(()=>window.__admin.db().records.length===1&&window.__admin.db().audit.length>=1));
+const axe=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
+check('axe admin 0',axe.violations.length===0);axe.violations.forEach(v=>log.push(' axe '+v.id+' '+v.nodes.length));
+check('no console errors',errors.length===0);errors.forEach(e=>log.push(' console '+e));
+await ctx.close();
+ctx=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+page=await ctx.newPage();await page.goto(base,{waitUntil:'load'});await page.waitForTimeout(1500);
+await page.screenshot({path:'/home/hatch/workspace/yemen-legacy-platform/tests/home-mobile.png'});
+check('mobile no overflow',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+await ctx.close();await browser.close();
+console.log(log.join('\n'));console.log(`loadMs=${loadMs} failures=${fail}`);process.exit(fail?1:0);
